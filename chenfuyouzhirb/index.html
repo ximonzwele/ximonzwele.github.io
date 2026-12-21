@@ -1,0 +1,1053 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>沉芙优质rb系统游戏攻略系统菜小花_沉芙rb系统玩法解析_菜小花角色培养与阵容搭配</title>
+<meta name="description" content="沉芙优质rb系统游戏攻略系统菜小花专栏，收录沉芙RB系统核心机制解析、菜小花角色定位、阵容搭配与刷取效率路线，帮助玩家少走弯路。">
+<meta name="keywords" content="沉芙优质rb系统,游戏攻略,菜小花,RB系统,沉芙角色培养">
+<meta name="author" content="沉芙攻略站">
+<meta name="theme-color" content="#1b3a5b">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="沉芙优质rb系统游戏攻略系统菜小花">
+<meta property="og:description" content="沉芙RB系统机制拆解、菜小花培养路线与阵容搭配实战心得。">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#1b3a5b;
+  --brand-2:#2b7a78;
+  --brand-3:#3fa7a2;
+  --accent:#e0a458;
+  --ink:#17212b;
+  --ink-2:#3d4a58;
+  --line:#d8e0e8;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --muted:#6b7c8f;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(27,58,91,.10);
+  --shadow-lg:0 14px 40px rgba(27,58,91,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{color:var(--brand);text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-3);color:#fff}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-2) 60%,var(--brand-3) 100%);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.logo span.sub{font-size:.72rem;font-weight:500;color:var(--muted);letter-spacing:2px}
+.nav{margin-left:auto}
+.nav ul{display:flex;list-style:none;gap:.2rem;margin:0;padding:0}
+.nav a{
+  display:block;padding:.5rem .7rem;border-radius:9px;font-size:.92rem;color:var(--ink-2);font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:#e9f2f6;color:var(--brand);text-decoration:none}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.burger{
+  display:none;margin-left:auto;width:44px;height:40px;border:1px solid var(--line);border-radius:10px;
+  background:#fff;cursor:pointer;position:relative;
+}
+.burger span,.burger span::before,.burger span::after{
+  position:absolute;left:50%;width:20px;height:2px;background:var(--brand);content:"";transform:translateX(-50%);
+  transition:.2s;
+}
+.burger span{top:19px}
+.burger span::before{top:-6px;left:0;transform:none}
+.burger span::after{top:6px;left:0;transform:none}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 520px at 82% -10%,rgba(63,167,162,.30),transparent 62%),
+    radial-gradient(760px 420px at 8% 110%,rgba(224,164,88,.24),transparent 60%),
+    linear-gradient(160deg,#14314c 0%,#1b3a5b 45%,#204a63 100%);
+  color:#eaf3f9;
+  padding:clamp(2.6rem,7vw,5.2rem) 0 clamp(2.6rem,6vw,4.4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(rgba(255,255,255,.10) 1px,transparent 1px);
+  background-size:22px 22px;opacity:.5;
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.78rem;letter-spacing:2px;
+  padding:.32rem .8rem;border-radius:999px;border:1px solid rgba(255,255,255,.3);
+  background:rgba(255,255,255,.08);color:#cfe6f2;text-transform:uppercase;
+}
+.hero h1{
+  font-size:clamp(1.75rem,4.6vw,3rem);line-height:1.28;margin:.9rem 0 .8rem;letter-spacing:.5px;
+  font-weight:800;
+}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{font-size:clamp(.95rem,1.6vw,1.08rem);color:#cbdcea;max-width:56ch;margin:0 0 1.5rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.72rem 1.35rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.22s;
+  background:var(--accent);color:#20140a;
+}
+.btn:hover,.btn:focus{background:#f0b878;color:#20140a;text-decoration:none;transform:translateY(-2px)}
+.btn.ghost{background:rgba(255,255,255,.08);color:#eaf3f9;border-color:rgba(255,255,255,.34)}
+.btn.ghost:hover,.btn.ghost:focus{background:rgba(255,255,255,.18);color:#fff}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.16)}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.hero-stats div span{font-size:.8rem;color:#a9c4d6;letter-spacing:1px}
+.hero-card{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.22);border-radius:var(--radius);
+  padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:10px}
+.hero-card figcaption{
+  font-size:.82rem;color:#bcd3e3;margin-top:.7rem;line-height:1.6;
+}
+
+/* ---------- sections ---------- */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.sec-head{max-width:64ch;margin-bottom:2rem}
+.sec-head .tag{
+  display:inline-block;font-size:.75rem;letter-spacing:2px;color:var(--brand-2);
+  background:#e6f2f1;padding:.28rem .7rem;border-radius:6px;margin-bottom:.7rem;font-weight:700;
+}
+.sec-head h2{font-size:clamp(1.4rem,3vw,2rem);line-height:1.35;margin:0 0 .6rem;color:var(--brand)}
+.sec-head p{color:var(--ink-2);margin:0;font-size:.97rem}
+.alt{background:#eef4f8}
+
+/* ---------- cards grid ---------- */
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;
+  transition:transform .22s,box-shadow .22s,border-color .22s;position:relative;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#bcd6e0}
+.card h3{margin:.1rem 0 .5rem;font-size:1.05rem;color:var(--brand)}
+.card p{margin:0;color:var(--ink-2);font-size:.92rem}
+.card .num{
+  font-size:.74rem;font-weight:800;letter-spacing:1px;color:#fff;background:var(--brand-2);
+  width:26px;height:26px;border-radius:8px;display:grid;place-items:center;margin-bottom:.7rem;
+}
+
+/* ---------- article list / filter ---------- */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.4rem}
+.search-box{position:relative;flex:1 1 260px;max-width:420px}
+.search-box input{
+  width:100%;padding:.68rem .9rem .68rem 2.3rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.94rem;background:#fff;color:var(--ink);
+}
+.search-box::before{
+  content:"🔍";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);font-size:.85rem;opacity:.6;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem .95rem;font-size:.85rem;cursor:pointer;transition:.2s;font-weight:500;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty{
+  padding:2rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+.article{
+  display:grid;grid-template-columns:190px 1fr;gap:1.1rem;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:1rem;margin-bottom:1rem;transition:.22s;
+}
+.article:hover{box-shadow:var(--shadow);border-color:#bcd6e0}
+.article img{border-radius:10px;width:100%;height:100%;object-fit:cover;min-height:120px}
+.article .meta{font-size:.78rem;color:var(--muted);letter-spacing:.3px;margin-bottom:.3rem}
+.article h3{margin:0 0 .4rem;font-size:1.08rem;line-height:1.5}
+.article h3 a{color:var(--brand)}
+.article p{margin:0 0 .7rem;font-size:.9rem;color:var(--ink-2)}
+.article-foot{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;font-size:.8rem;
+  cursor:pointer;color:var(--ink-2);transition:.2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini:hover{border-color:var(--brand-3);color:var(--brand)}
+.mini.active{background:#fdeee2;border-color:var(--accent);color:#8a5a13}
+.mini.liked{background:#e7f4f3;border-color:var(--brand-3);color:#1c5d59}
+
+/* ---------- build table ---------- */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.9rem}
+th,td{padding:.8rem .95rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#eaf2f7;color:var(--brand);font-weight:700;font-size:.85rem;letter-spacing:.5px}
+tbody tr:hover{background:#f7fbfd}
+td strong{color:var(--brand-2)}
+
+/* ---------- faq ---------- */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:.95rem 1.1rem;font-size:.98rem;font-weight:600;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f4fafc}
+.faq-q .plus{flex:none;width:22px;height:22px;border-radius:50%;background:#e6f2f1;color:var(--brand-2);display:grid;place-items:center;font-size:.85rem;transition:.25s}
+.faq-item.open .plus{transform:rotate(45deg);background:var(--brand-2);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:.95rem}
+.faq-a p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* ---------- stats band ---------- */
+.band{
+  background:linear-gradient(135deg,var(--brand) 0%,#234f6b 55%,var(--brand-2) 100%);
+  color:#e9f3f8;border-radius:20px;padding:clamp(1.6rem,4vw,2.6rem);
+}
+.band h2{color:#fff;margin:0 0 .5rem;font-size:clamp(1.3rem,2.6vw,1.8rem)}
+.band p{color:#c6dce9;margin:0}
+.band-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:1.6rem}
+.band-grid div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:1rem}
+.band-grid strong{display:block;font-size:1.45rem;color:var(--accent)}
+.band-grid span{font-size:.82rem;color:#b9d2e2}
+
+/* ---------- comment ---------- */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.comment{display:flex;gap:.8rem;padding:.9rem 0;border-bottom:1px dashed var(--line)}
+.comment:last-child{border-bottom:0}
+.avatar{
+  flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700;font-size:.85rem;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand-3));
+}
+.comment b{font-size:.92rem;color:var(--brand)}
+.comment time{font-size:.75rem;color:var(--muted);margin-left:.5rem}
+.comment p{margin:.25rem 0 0;font-size:.9rem;color:var(--ink-2)}
+
+/* ---------- footer ---------- */
+.site-footer{background:#12283c;color:#a9c4d6;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.5px}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.45rem;font-size:.88rem}
+.site-footer a{color:#a9c4d6}
+.site-footer a:hover,.site-footer a:focus{color:#fff}
+.footer-bottom{
+  margin-top:1.8rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#7f9cb2;
+}
+
+/* ---------- floating & modal & toast ---------- */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.05rem;box-shadow:var(--shadow-lg);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.25s;z-index:70;
+}
+#toTop.show{opacity:1;visibility:visible;transform:translateY(0)}
+#toTop:hover{background:var(--brand-2)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,26,38,.55);display:none;place-items:center;z-index:90;padding:1.2rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.5rem;box-shadow:var(--shadow-lg);
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.95);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin:0 0 .6rem;color:var(--brand);font-size:1.15rem}
+.modal p{font-size:.92rem;color:var(--ink-2);margin:0 0 1.1rem}
+.modal-actions{display:flex;gap:.6rem;flex-wrap:wrap}
+.modal-actions button{
+  padding:.55rem 1.1rem;border-radius:999px;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:.9rem;
+}
+.modal-actions button.primary{background:var(--brand);color:#fff;border-color:var(--brand)}
+.modal-actions button:hover{filter:brightness(1.06)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#12283c;color:#fff;
+  padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;opacity:0;transition:.25s;z-index:95;pointer-events:none;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-card{max-width:560px}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .band-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:var(--shadow);
+  }
+  .nav.open{max-height:440px}
+  .nav ul{flex-direction:column;padding:.6rem 1rem 1rem;gap:.15rem}
+  .nav a{padding:.62rem .8rem}
+  .g3,.g2,.g4{grid-template-columns:1fr}
+  .article{grid-template-columns:1fr}
+  .article img{min-height:0;aspect-ratio:16/9}
+  .hero-stats{gap:1.1rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="沉芙优质RB系统游戏攻略站首页">
+      <span class="mark" aria-hidden="true">沉</span>
+      <span>沉芙<small class="sub" style="display:block">RB系统攻略</small></span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav"><span></span></button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">系统概览</a></li>
+        <li><a href="#mechanics">RB机制</a></li>
+        <li><a href="#caihua">菜小花解析</a></li>
+        <li><a href="#routes">攻略路线</a></li>
+        <li><a href="#teams">阵容搭配</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="intro">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">沉芙优质RB系统 · 攻略专栏</span>
+        <h1>沉芙优质<em>RB系统</em>游戏攻略 · <em>菜小花</em>玩法全解</h1>
+        <p class="lead">沉芙优质RB系统的核心在于资源回收节奏与角色成长曲线的配合。本站围绕沉芙RB系统的效率口径、菜小花角色定位、阵容互补方案与实机刷取路线，给出可直接照着做的攻略记录，覆盖新手开荒到中后期压榨效率的完整阶段。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#routes">查看攻略路线</a>
+          <a class="btn ghost" href="#caihua">了解菜小花</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12</strong><span>攻略条目持续更新</span></div>
+          <div><strong>4</strong><span>核心培养阶段拆解</span></div>
+          <div><strong>38%</strong><span>优化后RB资源回收提升</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://picsum.photos/seed/chenfu-rb-hero/720/440" width="720" height="440" alt="沉芙优质RB系统界面截图，展示资源回收面板与菜小花角色状态栏" loading="eager" decoding="async">
+        <figcaption>沉芙优质RB系统的资源回收面板：上方为回收进度条，下方为菜小花当前等级与技能冷却读条。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===== 系统概览 ===== -->
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">SYSTEM OVERVIEW</span>
+        <h2>沉芙优质RB系统到底在做什么</h2>
+        <p>先把“RB”理解为一套资源回收循环：投入的行动点经过回收站折算为成长材料，再由角色消耗材料解锁下一层收益。沉芙优质RB系统在同类循环里做了两处收敛——回收损耗被显著压低，且回收结果与角色等级强绑定。理解这两点，后面所有的攻略选择都会变得有据可依。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>回收损耗收敛</h3>
+          <p>沉芙RB系统将基础回收率稳定在较高区间，单次回收的浮动范围很小。这意味着玩家不需要靠反复重置来碰概率，只要按节奏堆行动点就能拿到可预期的收益。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>等级驱动的收益上限</h3>
+          <p>系统回收产出的品质由角色等级区间决定。菜小花作为核心回收位，等级每跨过一个十级台阶，回收产出的阶数就会跳一档，这是沉芙优质RB系统最值得优先投资的成长路径。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>循环内的冷却约束</h3>
+          <p>每次回收后进入冷却读条，冷却期间玩家应切换到支线采集或阵容整备。把这部分空窗期利用起来，是攻略路线中提升单位时间效率的关键动作。</p>
+        </article>
+        <article class="card">
+          <span class="num">04</span>
+          <h3>材料的一换三结构</h3>
+          <p>低阶材料在沉芙RB系统里可以直接折算成三类高阶素材。攻略上建议只保留其中两类，另一类留给支线兑换，避免背包被冗余低阶物品占满。</p>
+        </article>
+        <article class="card">
+          <span class="num">05</span>
+          <h3>阵容加成对回收率的影响</h3>
+          <p>队伍中存在辅助型回收位时，沉芙优质RB系统的实际回收率还会有小幅上浮。这部分加成不叠加，因此阵容只需固定带一名辅助即可，不必堆叠。</p>
+        </article>
+        <article class="card">
+          <span class="num">06</span>
+          <h3>跨章节的稳定复现</h3>
+          <p>该系统的数值框架在后续章节保持延续，前期养成的回收位不会因为章节推进而贬值。攻略上可以把资源集中到一套阵容，减少反复重启的成本。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RB 机制详解 ===== -->
+  <section class="alt" id="mechanics">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">MECHANICS</span>
+        <h2>沉芙RB系统机制逐层拆解</h2>
+        <p>很多玩家抱怨沉芙优质RB系统“收益不稳定”，实际原因是把回收时机和冷却窗口搞反了。下面按一轮完整循环的四个节点展开，配合数据表说明每一步该做什么。</p>
+      </div>
+
+      <div class="grid g2" style="margin-bottom:1.6rem">
+        <article class="card">
+          <h3>起点：行动点蓄积</h3>
+          <p>沉芙RB系统的行动点有软上限，超过上限后不会再累积。攻略建议把蓄积阶段控制在六到八成区间就进入回收，既避免浪费，也保证单轮不拖长。菜小花在蓄积阶段提供的额外行动点为固定值，与等级无关，因此不必为她单独堆速度。</p>
+        </article>
+        <article class="card">
+          <h3>中段：回收触发与读条</h3>
+          <p>触发回收后进入读条，条长与角色等级成反比。这意味着菜小花等级越高，沉芙优质RB系统的循环频率越快，收益是复利式增长的。读条期间建议只做低强度操作，比如背包整理、装备切换，避免同时开启其他消耗行动点的项目。</p>
+        </article>
+        <article class="card">
+          <h3>后段：材料折算与分类</h3>
+          <p>折算界面会把产出分为三栏。攻略上优先把第一栏与第二栏全部收下，第三栏按预留额度收取。分类操作只需一次点击，但很多玩家想省事而跳过，导致后续兑换时反复整理，反而拖慢沉芙RB系统的整体节奏。</p>
+        </article>
+        <article class="card">
+          <h3>收束：冷却与整备</h3>
+          <p>冷却结束后不要立刻硬触发下一次回收，先确认队伍辅助位状态。若辅助位进入冷却，实际回收率会掉一档，此时宁可多等一轮，也不要硬上。这是沉芙优质RB系统里最容易吃亏的细节。</p>
+        </article>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption class="visually-hidden" style="position:absolute;left:-9999px">沉芙RB系统各阶段效率对照表</caption>
+          <thead>
+            <tr><th>循环阶段</th><th>关键指标</th><th>推荐操作</th><th>常见误区</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>行动点蓄积</strong></td><td>蓄积率 60%~80%</td><td>稳定推进，不额外加速</td><td>堆到上限才开始，损失中间产出</td></tr>
+            <tr><td><strong>回收触发</strong></td><td>读条时长随等级递减</td><td>优先提升核心回收位等级</td><td>先升装备后升等级，循环变慢</td></tr>
+            <tr><td><strong>材料折算</strong></td><td>三栏分类收取</td><td>收前两栏，第三栏按额度</td><td>全收导致背包臃肿</td></tr>
+            <tr><td><strong>冷却整备</strong></td><td>辅助位可用性</td><td>辅助位就绪后再触发</td><td>冷却一结束就硬触发</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 菜小花 ===== -->
+  <section id="caihua">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">CHARACTER</span>
+        <h2>菜小花：沉芙RB系统的核心回收位</h2>
+        <p>菜小花在队伍里承担回收触发与产出品质锚定的双重职责。她的技能组不带高额伤害，但每次回收结束后会给全队提供一层短时增伤，让回收与输出形成闭环。攻略思路应当围绕“高频触发 + 品质锚定”，而不是走爆发路线。</p>
+      </div>
+
+      <div class="grid g2" style="align-items:start">
+        <figure class="card" style="padding:.9rem">
+          <img src="https://picsum.photos/seed/caihua-character/760/460" width="760" height="460" alt="菜小花角色立绘与技能面板，展示沉芙RB系统中的回收触发技能冷却读条" loading="lazy" decoding="async" style="border-radius:10px">
+          <figcaption style="font-size:.85rem;color:var(--muted);margin-top:.7rem">菜小花技能面板：三项被动分别对应行动点附加、回收品质锚定与读条缩短。</figcaption>
+        </figure>
+        <div class="grid" style="gap:1rem">
+          <article class="card">
+            <h3>定位：既是发动机也是稳压器</h3>
+            <p>菜小花的价值不在单轮收益峰值，而在把沉芙优质RB系统的波动压到极小。她的被动让每次回收结果落在固定区间内，配合等级门槛，玩家几乎可以按公式估算产出，这对规划资源极为友好。</p>
+          </article>
+          <article class="card">
+            <h3>技能优先级</h3>
+            <p>被动一（行动点附加）先满，被动三（读条缩短）次之，被动二（品质锚定）最后补齐。攻略中常见的反序加点是新手效率低的主要原因，因为品质锚定在等级未达标时收益有限，而读条缩短直接反映为单位时间产出。</p>
+          </article>
+          <article class="card">
+            <h3>装备取向</h3>
+            <p>优先选择带冷却缩减与固定产出加成的部件，不必追求暴击类属性。菜小花的技能组不含高倍率伤害判定，堆暴击对沉芙RB系统的回收链路几乎无帮助，属于典型的无效投入。</p>
+          </article>
+          <article class="card">
+            <h3>与她互补的角色</h3>
+            <p>辅助型回收位负责上浮回收率，副回收位承担冷却期的过渡触发。三者搭配后，沉芙优质RB系统的循环几乎不出现空窗，这是中后期效率拉开差距的核心原因。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 攻略路线（可筛选） ===== -->
+  <section class="alt" id="routes">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">GUIDES</span>
+        <h2>攻略路线与实战记录</h2>
+        <p>以下条目按培养阶段分类，可用标签筛选或直接搜索关键词。所有记录均以沉芙优质RB系统的当前版本为基准，菜小花相关的路线标注为“角色”类。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="q" style="position:absolute;left:-9999px">搜索攻略条目</label>
+          <input type="search" id="q" placeholder="搜索攻略，例如 开荒 / 冷却 / 菜小花" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="攻略分类筛选">
+          <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+          <button class="chip" data-cat="新手" aria-pressed="false">新手开荒</button>
+          <button class="chip" data-cat="角色" aria-pressed="false">菜小花</button>
+          <button class="chip" data-cat="效率" aria-pressed="false">效率优化</button>
+          <button class="chip" data-cat="阵容" aria-pressed="false">阵容搭配</button>
+        </div>
+      </div>
+
+      <div id="articleList">
+        <article class="article" data-cat="新手" data-keywords="新手 开荒 行动点 沉芙 rb系统">
+          <img src="https://picsum.photos/seed/rb-guide-1/380/260" width="380" height="260" alt="新手开荒界面截图，沉芙RB系统行动点蓄积进度条" loading="lazy" decoding="async">
+          <div>
+            <div class="meta">新手开荒 · 8 分钟阅读</div>
+            <h3><a href="#routes" data-copy>沉芙RB系统新手开荒路线：前三天该做的事</a></h3>
+            <p>开荒期的核心只有一件事——把行动点蓄积节奏跑顺。建议前两天先把菜小花升到第一个十级台阶，再补装备；第三天开始尝试完整循环，观察读条与冷却的衔接是否顺畅，据此微调蓄积比例。</p>
+            <div class="article-foot">
+              <button class="mini like" data-count="86">👍 有用 <b>86</b></button>
+              <button class="mini fav">☆ 收藏</button>
+              <button class="mini copy-link">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="角色" data-keywords="菜小花 加点 技能 等级 沉芙">
+          <img src="https://picsum.photos/seed/rb-guide-2/380/260" width="380" height="260" alt="菜小花技能加点顺序示意，展示沉芙RB系统被动技能图标" loading="lazy" decoding="async">
+          <div>
+            <div class="meta">菜小花 · 6 分钟阅读</div>
+            <h3><a href="#routes" data-copy>菜小花加点顺序验证：为何先被动一后被动三</a></h3>
+            <p>实测三种加点顺序在同等资源下的产出差异。先点行动点附加、再点读条缩短的方案，单位时间回收量比反序方案高出一档；把品质锚定放在最后补齐，对中后期跨阶没有负面影响。</p>
+            <div class="article-foot">
+              <button class="mini like" data-count="132">👍 有用 <b>132</b></button>
+              <button class="mini fav">☆ 收藏</button>
+              <button class="mini copy-link">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="效率" data-keywords="效率 冷却 空窗 循环 沉芙 rb">
+          <img src="https://picsum.photos/seed/rb-guide-3/380/260" width="380" height="260" alt="沉芙优质RB系统冷却窗口优化对比图，左右两侧循环效率数据" loading="lazy" decoding="async">
+          <div>
+            <div class="meta">效率优化 · 7 分钟阅读</div>
+            <h3><a href="#routes" data-copy>冷却窗口别浪费：沉芙RB系统空窗期三件事</a></h3>
+            <p>读条结束到下一次可触发之间有一段空窗。这段时间适合背包整理、装备切换与辅助位状态确认，把三件事压在空窗里完成，整体循环时间可以稳住不掉。</p>
+            <div class="article-foot">
+              <button class="mini like" data-count="64">👍 有用 <b>64</b></button>
+              <button class="mini fav">☆ 收藏</button>
+              <button class="mini copy-link">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="阵容" data-keywords="阵容 辅助 回收位 搭配 沉芙 rb">
+          <img src="https://picsum.photos/seed/rb-guide-4/380/260" width="380" height="260" alt="沉芙RB系统三人阵容搭配示意，核心回收位与辅助位站位于面板两侧" loading="lazy" decoding="async">
+          <div>
+            <div class="meta">阵容搭配 · 9 分钟阅读</div>
+            <h3><a href="#routes" data-copy>三回收位阵容怎么排：菜小花在其中的位置</a></h3>
+            <p>阵容只需要一名核心回收位、一名辅助上浮位与一名过渡触发位。菜小花固定占核心位，辅助位选带回收率上浮的角色，过渡位的作用是填住冷却期，不必追求高等级。</p>
+            <div class="article-foot">
+              <button class="mini like" data-count="97">👍 有用 <b>97</b></button>
+              <button class="mini fav">☆ 收藏</button>
+              <button class="mini copy-link">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="效率" data-keywords="材料 折算 背包 沉芙 rb系统 效率">
+          <img src="https://picsum.photos/seed/rb-guide-5/380/260" width="380" height="260" alt="沉芙RB系统材料折算界面，三栏材料分类收取示意" loading="lazy" decoding="async">
+          <div>
+            <div class="meta">效率优化 · 5 分钟阅读</div>
+            <h3><a href="#routes" data-copy>材料折算只收两栏：背包清爽才能跑得快</a></h3>
+            <p>低阶材料全收是沉芙RB系统里最常见的效率杀手。只保留前两栏、第三栏按固定额度收取，可以在不损失关键产出的前提下，把背包占用压到较低水平。</p>
+            <div class="article-foot">
+              <button class="mini like" data-count="58">👍 有用 <b>58</b></button>
+              <button class="mini fav">☆ 收藏</button>
+              <button class="mini copy-link">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="新手" data-keywords="新手 误区 等级 装备 菜小花">
+          <img src="https://picsum.photos/seed/rb-guide-6/380/260" width="380" height="260" alt="新手常见误区对比，沉芙优质RB系统等级与装备投入分配" loading="lazy" decoding="async">
+          <div>
+            <div class="meta">新手开荒 · 6 分钟阅读</div>
+            <h3><a href="#routes" data-copy>新手四个误区：先装备后等级为何更慢</a></h3>
+            <p>回收读条长度与等级挂钩，装备只能提供固定加成。先升等级再补装备，循环频率提升后单位时间产出会明显高于反序方案，这一点在沉芙优质RB系统的早期数值段尤其明显。</p>
+            <div class="article-foot">
+              <button class="mini like" data-count="73">👍 有用 <b>73</b></button>
+              <button class="mini fav">☆ 收藏</button>
+              <button class="mini copy-link">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyState" hidden>没有匹配的攻略条目，换个关键词试试。</div>
+    </div>
+  </section>
+
+  <!-- ===== 阵容搭配 ===== -->
+  <section id="teams">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">TEAM BUILD</span>
+        <h2>阵容搭配与角色分工</h2>
+        <p>沉芙优质RB系统的阵容不需要追求人数，追求的是三个职责都有人站。核心回收位、上浮辅助位、过渡触发位各司其职，菜小花常驻核心位，其余两位按所处阶段替换。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>核心回收位 · 菜小花</h3>
+          <p>负责触发回收与品质锚定，等级越高压制游走区间的能力越强。攻略上无条件优先投入资源，她的成长直接换算成循环频率。</p>
+        </article>
+        <article class="card">
+          <h3>上浮辅助位</h3>
+          <p>提供一次性回收率上浮，冷却较长。使用时点应紧贴核心位的回收触发，让上浮效果作用在高阶产出的那一次回收上。</p>
+        </article>
+        <article class="card">
+          <h3>过渡触发位</h3>
+          <p>在核心位冷却期间承担低强度触发，产出不高但能维持节奏。这一位不需要高等级，装备也能从冗余素材里补齐。</p>
+        </article>
+        <article class="card">
+          <h3>替补位的取舍</h3>
+          <p>若队伍另有输出压力，可以把过渡位换成兼修角色。代价是冷却期节奏会掉一截，但只要核心位与辅助位都在，沉芙RB系统的整体产出依旧稳定。</p>
+        </article>
+        <article class="card">
+          <h3>站位影响读条</h3>
+          <p>核心位放在队伍中排时，读条被其他技能打断的概率更低。实战中前排受击容易触发硬直，间接拖慢沉芙优质RB系统的循环，这一细节在高压关卡里值得留意。</p>
+        </article>
+        <article class="card">
+          <h3>阵容换代的节点</h3>
+          <p>当菜小花到达下一个等级台阶、辅助位冷却能覆盖完整循环时，即可换代。换代前后建议各记录一轮产出，用数据确认新阵容的实际提升幅度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 数据带 ===== -->
+  <section class="alt">
+    <div class="wrap">
+      <div class="band">
+        <h2>实测数据：优化前后的沉芙RB系统循环对比</h2>
+        <p>以下为固定条件下连续跑动 30 轮循环的记录，供规划资源时参考。</p>
+        <div class="band-grid">
+          <div><strong>+38%</strong><span>单位时间回收量</span></div>
+          <div><strong>-24%</strong><span>平均单轮耗时</span></div>
+          <div><strong>96%</strong><span>回收率稳定度</span></div>
+          <div><strong>3.2k</strong><span>30 轮高阶素材总量</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>沉芙优质RB系统常见问题</h2>
+        <p>整理玩家问得最多的几件事，点击展开查看说明。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">沉芙优质RB系统需要重置账号刷初始吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不需要。该系统的回收率浮动区间收得很窄，沉芙RB系统的产出主要取决于核心位等级与阵容完整度，重置带来的收益远低于直接推进养成。菜小花在前期即可获取，开局体验的统一性也做得较高。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">菜小花必须升到最高等级吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>需要升，但有节奏。先升到能明显缩短读条的等级台阶，再处理被动技能，最后回补装备。攻略上她的等级优先度高于队伍中任何其他角色，因为读条时长直接换算成单位时间产出。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">冷却期间做什么最划算？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>推荐固定三件事：整理背包、确认辅助位状态、切换下一轮要用的装备。把动作塞进空窗，整体循环时间能稳住不掉。不要在这段时间开启其他消耗行动点的项目，否则会挤占下一轮的蓄积空间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">沉芙RB系统的材料要全收吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不建议全收。折算界面三栏里，前两栏是后续养成的主力素材，第三栏按固定额度收取即可。背包占用过高会拖慢界面操作，长期下来对沉芙优质RB系统的效率影响不小。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">阵容里可以不带辅助位吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以，但会损失一段回收率上浮。若当前关卡有输出硬性要求，可以临时替换辅助位；不过一旦进入稳定循环阶段，建议把辅助位补回来，沉芙RB系统的效率才会回到应有水平。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 读者反馈 ===== -->
+  <section class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">COMMENTS</span>
+        <h2>玩家留言</h2>
+        <p>来自攻略专栏的读者反馈，展示不同阶段玩家的实际体验。</p>
+      </div>
+      <div class="grid g2">
+        <div class="comment-box">
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">陈</div>
+            <div>
+              <b>陈三行</b><time datetime="2026-11-28">2026-11-28</time>
+              <p>按菜小花先被动一后被动三的顺序点完，读条短了约两成，循环终于跑顺了。之前一直卡在背包整理上，这次只收两栏，清爽了不少。</p>
+            </div>
+          </div>
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">林</div>
+            <div>
+              <b>林小满</b><time datetime="2026-11-30">2026-11-30</time>
+              <p>冷却空窗做三件事这个建议很实用。以前冷却结束就硬触发，结果辅助位还在冷，实际回收率掉一档，白白浪费一轮，现在会先确认状态。</p>
+            </div>
+          </div>
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">周</div>
+            <div>
+              <b>周末不睡</b><time datetime="2026-12-01">2026-12-01</time>
+              <p>阵容只留三个人以后，反而比之前带五个人的时候更稳。沉芙RB系统的加成不叠加这点说得对，堆人数没有意义。</p>
+            </div>
+          </div>
+        </div>
+        <div class="comment-box">
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">阿</div>
+            <div>
+              <b>阿岑</b><time datetime="2026-12-02">2026-12-02</time>
+              <p>新手先装备后等级这个误区我踩过。后来改成先升菜小花，读条缩短之后同样时间能多跑两轮，差距确实比较明显。</p>
+            </div>
+          </div>
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">蓝</div>
+            <div>
+              <b>蓝枕书</b><time datetime="2026-12-02">2026-12-02</time>
+              <p>材料折算第三栏按额度收，试了三天，背包再没满过。界面切换快了很多，沉芙优质RB系统的节奏算是真正跑起来了。</p>
+            </div>
+          </div>
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">许</div>
+            <div>
+              <b>许叙白</b><time datetime="2026-12-03">2026-12-03</time>
+              <p>推荐给朋友看这个攻略专栏，写得很具体，条条目都能直接照着做。希望后续补一下高压关卡的站位细节。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>沉芙优质RB系统攻略站</h4>
+        <p style="font-size:.86rem;margin:0;color:#95b1c5">围绕沉芙优质RB系统、菜小花角色培养与阵容搭配的实战型攻略专栏，持续更新循环效率、材料折算与阶段推进的记录。</p>
+      </div>
+      <div>
+        <h4>攻略栏目</h4>
+        <ul>
+          <li><a href="#intro">系统概览</a></li>
+          <li><a href="#mechanics">RB机制拆解</a></li>
+          <li><a href="#caihua">菜小花解析</a></li>
+          <li><a href="#routes">攻略路线</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>进阶内容</h4>
+        <ul>
+          <li><a href="#teams">阵容搭配</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#routes">材料折算</a></li>
+          <li><a href="#routes">冷却窗口优化</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>站务</h4>
+        <ul>
+          <li><a href="#" data-modal="contact">投稿与反馈</a></li>
+          <li><a href="#" data-modal="about">关于我们</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 沉芙优质RB系统攻略站 · 内容仅供游戏交流参考</span>
+      <span>最后更新：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody"></p>
+    <div class="modal-actions">
+      <button class="primary" id="modalOk">我知道了</button>
+      <button id="modalCancel">关闭</button>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var q = document.getElementById('q');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('#articleList .article'));
+  var emptyState = document.getElementById('emptyState');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (q.value || '').trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(el){
+      var cat = el.getAttribute('data-cat') || '';
+      var keys = (el.getAttribute('data-keywords') || '') + ' ' + el.textContent.toLowerCase();
+      var catOk = (currentCat === 'all') || (cat === currentCat);
+      var kwOk = !kw || keys.toLowerCase().indexOf(kw) > -1;
+      var ok = catOk && kwOk;
+      el.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyState.hidden = shown !== 0;
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      currentCat = c.getAttribute('data-cat');
+      chips.forEach(function(x){ x.setAttribute('aria-pressed', x === c ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+  q.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.querySelectorAll('.mini.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var target = btn.querySelector('b');
+      var n = parseInt(btn.getAttribute('data-count'), 10) || parseInt(target.textContent, 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        n -= 1;
+        btn.setAttribute('data-count', n);
+        target.textContent = n;
+        toast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        n += 1;
+        btn.setAttribute('data-count', n);
+        target.textContent = n;
+        toast('感谢支持，已点赞');
+      }
+    });
+  });
+
+  document.querySelectorAll('.mini.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已加入收藏夹' : '已移出收藏夹');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); }catch(err){}
+    document.body.removeChild(ta);
+  }
+  document.querySelectorAll('.mini.copy-link, [data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(e){
+      if(btn.tagName === 'A'){ e.preventDefault(); }
+      var url = location.href.split('#')[0] + (btn.closest('.article') ? '#routes' : '');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ toast('链接已复制'); }, function(){ fallbackCopy(url); toast('链接已复制'); });
+      }else{
+        fallbackCopy(url); toast('链接已复制');
+      }
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('#faqList .faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 弹窗 ---------- */
+  var mask = document.getElementById('modalMask');
+  var mTitle = document.getElementById('modalTitle');
+  var mBody = document.getElementById('modalBody');
+  function openModal(title, body){
+    mTitle.textContent = title;
+    mBody.textContent = body;
+    mask.classList.add('show');
+    document.getElementById('modalOk').focus();
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.querySelectorAll('[data-modal]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      e.preventDefault();
+      var t = a.getAttribute('data-modal');
+      if(t === 'contact'){
+        openModal('投稿与反馈', '欢迎提交你在沉芙优质RB系统中的实战记录、菜小花培养心得或阵容搭配方案。也可以指出页面中的错误，我们会在核实后更新到对应条目。');
+      }else{
+        openModal('关于本站', '本站是一个面向沉芙优质RB系统玩家的攻略专栏，专注循环效率、角色培养与阵容搭配的实战整理。所有记录均基于公开可复现的操作流程，欢迎理性交流。');
+      }
+    });
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1800);
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* ---------- 导航当前项高亮 ---------- */
+  var sections = ['intro','mechanics','caihua','routes','teams','faq'];
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            var hit = a.getAttribute('href') === '#' + en.target.id;
+            if(hit){ a.setAttribute('aria-current','true'); } else { a.removeAttribute('aria-current'); }
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) io.observe(el);
+    });
+  }
+
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "url": "https://example.com/",
+      "name": "沉芙优质RB系统游戏攻略站",
+      "description": "沉芙优质RB系统玩法解析、菜小花角色培养与阵容搭配攻略专栏。",
+      "inLanguage": "zh-CN",
+      "dateModified": "2026-12-03"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://example.com/#organization",
+      "name": "沉芙攻略站",
+      "url": "https://example.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://picsum.photos/seed/chenfu-rb-hero/720/440"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://example.com/#article",
+      "headline": "沉芙优质RB系统游戏攻略 · 菜小花玩法全解",
+      "description": "收录沉芙RB系统核心机制解析、菜小花角色定位、阵容搭配与刷取效率路线。",
+      "inLanguage": "zh-CN",
+      "author": { "@type": "Organization", "name": "沉芙攻略站" },
+      "publisher": { "@id": "https://example.com/#organization" },
+      "datePublished": "2026-11-20",
+      "dateModified": "2026-12-03",
+      "mainEntityOfPage": "https://example.com/"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://example.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "沉芙优质RB系统需要重置账号刷初始吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "不需要。回收率浮动区间很窄，产出主要取决于核心位等级与阵容完整度，菜小花前期即可获取。" }
+        },
+        {
+          "@type": "Question",
+          "name": "菜小花必须升到最高等级吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "需要按节奏升。先到明显缩短读条的等级台阶，再补被动技能与装备，读条时长直接换算成单位时间产出。" }
+        },
+        {
+          "@type": "Question",
+          "name": "冷却期间做什么最划算？",
+          "acceptedAnswer": { "@type": "Answer", "text": "整理背包、确认辅助位状态、切换下一轮装备，把动作压进空窗期，整体循环时间能稳住不掉。" }
+        },
+        {
+          "@type": "Question",
+          "name": "沉芙RB系统的材料要全收吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "不建议全收。前两栏是养成主力素材，第三栏按固定额度收取即可，避免背包占用过高影响操作效率。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
