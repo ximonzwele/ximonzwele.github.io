@@ -1,0 +1,817 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我叫江怡是一名舞蹈艺考生_舞蹈艺考备考日常_舞蹈艺考生经验分享</title>
+<meta name="description" content="我叫江怡是一名舞蹈艺考生，这里记录我从备考、软开度训练到省统考与校考的真实经历，分享舞蹈艺考生训练方法与心态调整经验。">
+<meta name="keywords" content="我叫江怡是一名舞蹈艺考生,舞蹈艺考,舞蹈艺考生备考,舞蹈艺考生日常,舞蹈艺考生经验">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💃</text></svg>">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "江怡",
+  "description": "舞蹈艺考生，记录舞蹈艺考备考训练、省统考与校考经验。",
+  "jobTitle": "舞蹈艺考生",
+  "knowsAbout": ["舞蹈艺考", "软开度训练", "剧目排练", "舞蹈基本功"]
+}
+</script>
+<style>
+:root{
+  --main:#6C4AB6;
+  --main-dark:#4B2E8A;
+  --accent:#E0559A;
+  --accent-soft:#FBE7F1;
+  --ink:#241F35;
+  --ink-soft:#5A5470;
+  --line:#E4E0EF;
+  --bg:#FBFAFE;
+  --card:#FFFFFF;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(76,58,140,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.8;font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--accent);color:#fff}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+
+/* Header */
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,250,254,.92);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:.85rem 0;gap:1rem}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.05rem;letter-spacing:.02em}
+.logo .dot{
+  width:2.2rem;height:2.2rem;border-radius:50%;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--main),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1.05rem;
+}
+.logo span.long{color:var(--ink-soft);font-weight:600}
+.nav-links{display:flex;align-items:center;gap:.35rem}
+.nav-links a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.93rem;color:var(--ink-soft);
+  transition:background .25s,color .25s;
+}
+.nav-links a:hover,.nav-links a.active{background:var(--accent-soft);color:var(--main-dark)}
+.burger{display:none;width:2.6rem;height:2.6rem;border-radius:12px;border:1px solid var(--line);background:#fff}
+.burger i{display:block;width:1.15rem;height:2px;background:var(--main);margin:.17rem auto;transition:.25s}
+.burger.open i:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.burger.open i:nth-child(2){opacity:0}
+.burger.open i:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;padding:clamp(3rem,7vw,5.5rem) 0 clamp(2.5rem,5vw,4rem)}
+.hero::before{
+  content:"";position:absolute;inset:-20% -10% auto auto;width:60vw;height:60vw;max-width:760px;max-height:760px;
+  background:radial-gradient(circle at 30% 30%,rgba(108,74,182,.20),transparent 62%),
+             radial-gradient(circle at 70% 70%,rgba(224,85,154,.16),transparent 60%);
+  border-radius:50%;z-index:-1;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.badge{
+  display:inline-flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  padding:.35rem .9rem;border-radius:999px;font-size:.82rem;color:var(--main-dark);box-shadow:var(--shadow);
+}
+.badge b{color:var(--accent)}
+h1{font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.28;letter-spacing:-.01em;margin:1rem 0 .9rem;font-weight:800}
+h1 em{font-style:normal;color:var(--main);background:linear-gradient(transparent 62%,var(--accent-soft) 62%);padding:0 .12em}
+.lead{color:var(--ink-soft);font-size:clamp(1rem,1.4vw,1.1rem);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  transition:transform .2s,box-shadow .25s,background .25s;border:1px solid transparent;
+}
+.btn-primary{background:linear-gradient(135deg,var(--main),var(--main-dark));color:#fff;box-shadow:0 10px 24px rgba(76,58,140,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(76,58,140,.34)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--main-dark)}
+.btn-ghost:hover{border-color:var(--main);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;padding-top:1.4rem;border-top:1px dashed var(--line)}
+.hero-stats div strong{display:block;font-size:1.55rem;color:var(--main);line-height:1.3}
+.hero-stats div span{font-size:.84rem;color:var(--ink-soft)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:26px;box-shadow:var(--shadow);object-fit:cover;aspect-ratio:4/5;width:100%}
+.float-card{
+  position:absolute;left:-6%;bottom:8%;background:#fff;border-radius:16px;padding:.8rem 1rem;
+  box-shadow:var(--shadow);border:1px solid var(--line);font-size:.84rem;max-width:230px;
+}
+.float-card b{display:block;color:var(--main-dark);font-size:.9rem}
+.float-card span{color:var(--ink-soft)}
+
+/* Sections */
+section{padding:clamp(2.8rem,5.5vw,4.6rem) 0}
+.sec-head{max-width:52em;margin-bottom:2.2rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--accent);font-weight:800;margin-bottom:.6rem;
+}
+h2{font-size:clamp(1.5rem,2.8vw,2.1rem);line-height:1.35;font-weight:800;letter-spacing:-.01em}
+h3{font-size:1.12rem;line-height:1.5;font-weight:800;margin-bottom:.5rem}
+.sec-head p{color:var(--ink-soft);margin-top:.85rem}
+
+/* Timeline */
+.timeline{position:relative;display:grid;gap:1rem}
+.tl-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.5rem;
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.tl-item:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#d9d0f0}
+.tl-num{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;font-weight:800;
+  background:var(--accent-soft);color:var(--main-dark);font-size:.95rem;
+}
+.tl-item p{color:var(--ink-soft);font-size:.95rem}
+
+/* Cards / grid */
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#d9d0f0}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.15rem 1.25rem 1.35rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body p{color:var(--ink-soft);font-size:.93rem}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.2rem}
+.tag{
+  font-size:.76rem;padding:.2rem .65rem;border-radius:999px;background:var(--bg);
+  border:1px solid var(--line);color:var(--ink-soft);
+}
+.card-foot{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:.8rem;border-top:1px dashed var(--line)}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.86rem;color:var(--ink-soft);
+  padding:.28rem .7rem;border-radius:999px;border:1px solid var(--line);background:#fff;transition:.2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.on{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:700}
+.fav-btn{font-size:.86rem;color:var(--ink-soft);padding:.28rem .7rem;border-radius:999px;transition:.2s}
+.fav-btn:hover{color:var(--main)}
+.fav-btn.on{color:var(--main-dark);font-weight:700;background:#EFEAFB}
+
+/* Filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.88rem;color:var(--ink-soft);transition:.2s;
+}
+.chip:hover{border-color:var(--main);color:var(--main-dark)}
+.chip.active{background:linear-gradient(135deg,var(--main),var(--main-dark));color:#fff;border-color:transparent;font-weight:700}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.45rem .9rem;margin-bottom:1.2rem;max-width:26rem;
+}
+.search-box input{border:none;outline:none;flex:1;font:inherit;font-size:.92rem;background:transparent;color:var(--ink)}
+.search-box svg{flex:0 0 auto;color:var(--ink-soft)}
+.empty-note{color:var(--ink-soft);font-size:.93rem;padding:1rem 0;display:none}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.about-grid img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:3/4;object-fit:cover;width:100%}
+.about-text p{color:var(--ink-soft);margin-bottom:1rem}
+.about-list{list-style:none;display:grid;gap:.65rem;margin-top:1.2rem}
+.about-list li{display:flex;gap:.7rem;align-items:flex-start;font-size:.95rem;color:var(--ink-soft)}
+.about-list li::before{
+  content:"◆";color:var(--accent);font-size:.72rem;line-height:1.9;flex:0 0 auto;
+}
+
+/* Quote band */
+.band{
+  background:linear-gradient(135deg,var(--main-dark),var(--main) 55%,var(--accent) 130%);
+  color:#fff;border-radius:26px;padding:clamp(1.8rem,4vw,3rem);position:relative;overflow:hidden;
+}
+.band::after{
+  content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;
+  background:rgba(255,255,255,.12);
+}
+.band blockquote{font-size:clamp(1.15rem,2.2vw,1.55rem);font-weight:700;line-height:1.65;max-width:38em}
+.band cite{display:block;margin-top:1rem;font-style:normal;font-size:.9rem;opacity:.9}
+
+/* FAQ */
+.faq-list{display:grid;gap:.75rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;padding:1.05rem 1.25rem;display:flex;justify-content:space-between;gap:1rem;
+  align-items:center;font-weight:700;font-size:.98rem;transition:background .2s;
+}
+.faq-q:hover{background:#F7F4FE}
+.faq-q .ico{flex:0 0 auto;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--accent-soft);color:var(--main-dark);display:grid;place-items:center;font-size:.85rem;transition:transform .25s}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;color:var(--ink-soft);font-size:.94rem}
+.faq-a p{padding:0 1.25rem 1.15rem}
+
+/* CTA footer */
+.cta{
+  background:#fff;border:1px solid var(--line);border-radius:26px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.5rem;
+  box-shadow:var(--shadow);
+}
+.cta h2{font-size:clamp(1.35rem,2.4vw,1.85rem)}
+.cta p{color:var(--ink-soft);margin-top:.6rem;max-width:32em;font-size:.95rem}
+.tool-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.mini-btn{
+  padding:.5rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.87rem;color:var(--main-dark);transition:.2s;font-weight:600;
+}
+.mini-btn:hover{border-color:var(--main);transform:translateY(-2px)}
+.mini-btn.on{background:var(--accent-soft);border-color:var(--accent)}
+
+/* Footer */
+footer{background:#231C38;color:#D9D2EC;margin-top:3rem;padding:3rem 0 1.6rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+footer p,footer a{color:#B7AFCE;font-size:.9rem}
+footer a:hover{color:#fff}
+.foot-links{list-style:none;display:grid;gap:.5rem}
+.foot-bottom{
+  margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem;font-size:.84rem;color:#9C93B8;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);transition:transform .35s;z-index:90;
+}
+.toast.show{transform:translate(-50%,0)}
+
+/* Top button */
+.top-btn{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--main),var(--main-dark));color:#fff;display:grid;place-items:center;
+  box-shadow:0 10px 24px rgba(76,58,140,.3);opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{transform:translateY(-3px)}
+
+/* Modal */
+.modal{position:fixed;inset:0;background:rgba(36,31,53,.55);display:none;place-items:center;z-index:100;padding:1.2rem}
+.modal.show{display:grid}
+.modal-card{
+  background:#fff;border-radius:20px;padding:1.8rem;max-width:380px;width:100%;
+  box-shadow:0 30px 60px rgba(0,0,0,.3);text-align:center;animation:pop .28s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal-card h3{color:var(--main-dark)}
+.modal-card p{color:var(--ink-soft);font-size:.93rem;margin:.6rem 0 1.2rem}
+.avatar{width:4.5rem;height:4.5rem;border-radius:50%;object-fit:cover;margin:0 auto .6rem;border:3px solid var(--accent-soft)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{max-width:460px;margin:0 auto}
+  .float-card{left:0}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;gap:.2rem;
+    max-height:0;overflow:hidden;transition:max-height .32s ease;box-shadow:var(--shadow);
+  }
+  .nav-links.open{max-height:22rem;padding-top:.8rem}
+  .nav-links a{padding:.7rem .9rem;border-radius:12px;font-size:.98rem}
+  .g3,.g2{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .tl-item{grid-template-columns:1fr;gap:.6rem}
+  .foot-grid{grid-template-columns:1fr}
+  .cta{flex-direction:column;align-items:flex-start}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top">
+      <span class="dot">江</span>
+      <span>江怡<span class="long"> · 舞蹈艺考生</span></span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false">
+      <i></i><i></i><i></i>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#timeline">备考历程</a>
+      <a href="#training">训练日常</a>
+      <a href="#journal">经验笔记</a>
+      <a href="#about">关于我</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="badge">2026 届 · <b>舞蹈艺考生</b> · 持续更新中</p>
+        <h1>我叫江怡，是一名<em>舞蹈艺考生</em>，正在把每一天的汗水和犹豫都写进备考日记</h1>
+        <p class="lead">从软开度到剧目排练，从省统考的候场到校考的自我介绍，我把舞蹈艺考这条路上真实的训练节奏、踩过的坑和调整心态的方法，一条条整理出来，给同样在准备舞蹈艺考的你一点可靠的参考。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#journal">看我的备考笔记</a>
+          <a class="btn btn-ghost" href="#faq">舞蹈艺考常见问题</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>4</strong><span>年系统舞蹈训练</span></div>
+          <div><strong>180+</strong><span>天持续训练打卡</span></div>
+          <div><strong>12</strong><span>所目标院校调研</span></div>
+          <div><strong>30+</strong><span>篇训练复盘</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1518834107812-67b0b7c58434?auto=format&fit=crop&w=900&q=80" alt="舞蹈艺考生江怡在练功房进行芭蕾基训软开度训练" loading="eager">
+        <div class="float-card">
+          <b>今日训练 3 小时</b>
+          <span>基训 70 分钟 · 剧目 80 分钟 · 体能 30 分钟</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section id="timeline">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Preparation Path</span>
+        <h2>一名舞蹈艺考生的备考时间线</h2>
+        <p>舞蹈艺考不是临考前冲刺，而是一段被拆得很细的长跑。下面是我从体能打底到统考、校考的完整节奏，每个阶段都有明确的重点和需要注意的地方。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item">
+          <div class="tl-num">01</div>
+          <div>
+            <h3>基础期：把软开度与核心能力先补起来</h3>
+            <p>这个阶段看起来最没有成就感。每天压腿、开肩、下腰，进步用毫米计算，但舞蹈艺考的基本功成绩几乎全靠这一年打下的底子。我给自己定的原则是每次训练前 20 分钟必做热身，压腿时呼吸不能停，宁慢不硬拉，避免拉伤影响后续排练。</p>
+          </div>
+        </article>
+        <article class="tl-item">
+          <div class="tl-num">02</div>
+          <div>
+            <h3>提升期：剧目定型与原跳旋转的稳定度</h3>
+            <p>剧目一旦确定就很少更换，因为舞蹈艺考的评委看的是完成度而不是数量。我把一支三分半的剧目拆成八个小段，每段单独练气息和衔接，再合成整支。转圈不稳的时候，我会录视频逐帧看肩膀是否先倒、重心是否提前移动。</p>
+          </div>
+        </article>
+        <article class="tl-item">
+          <div class="tl-num">03</div>
+          <div>
+            <h3>冲刺期：统考模拟与体能管理</h3>
+            <p>冲刺期最重要的不是加量，而是把身体状态调到考试当天那一上午。我开始做完整的模拟流程：换装、候场、进场、报幕、跳完谢幕，然后立刻复盘。这个阶段睡眠比训练更值得守住，因为肌肉记忆的稳定需要恢复做支撑。</p>
+          </div>
+        </article>
+        <article class="tl-item">
+          <div class="tl-num">04</div>
+          <div>
+            <h3>校考期：院校风格差异与择校权衡</h3>
+            <p>不同院校对舞蹈艺考生的偏好差异很大，有的更看重基本功，有的更看重剧目表现力和身体条件。我会把每所学校往年的考试内容整理成表格，再对照自己目前的强弱项决定报考顺序和练习重心。舞蹈艺考的择校，本质是一次很理性的自我评估。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Training -->
+  <section id="training">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Daily Training</span>
+        <h2>舞蹈艺考生的训练日常：一天里都在练什么</h2>
+        <p>很多人以为舞蹈艺考生每天就是跳舞，实际上训练分成好几块，每一块的疲劳感和恢复方式都不同。下面是我一周里最常重复的几项内容和我自己的做法。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=800&q=80" alt="舞蹈艺考生在把杆前练习芭蕾基训动作" loading="lazy">
+          <div class="card-body">
+            <h3>芭蕾基训：肌肉控制的地基</h3>
+            <p>每天固定的把上、把下组合，练的是后背立起来之后还能活动四肢的能力。舞蹈艺考的基本功环节，动作是否干净利落往往比幅度更能拉开差距。我习惯把最累的组合放在状态最好的时段完成。</p>
+            <div class="tags"><span class="tag">基本功</span><span class="tag">芭蕾基训</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=80" alt="舞蹈艺考生在软垫上做软开度与拉伸训练" loading="lazy">
+          <div class="card-body">
+            <h3>软开度：慢一点反而更快</h3>
+            <p>软开度训练是舞蹈艺考最容易受伤也最需要耐心的一项。我用计时器控制每个部位停留的时间，配合呼吸慢慢进入，结束后立刻做主动收缩，让柔韧和力量一起长。急性进步之后的回缩，是很多人忽略的细节。</p>
+            <div class="tags"><span class="tag">软开度</span><span class="tag">拉伸</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=800&q=80" alt="舞蹈艺考生在镜前排练剧目动作细节" loading="lazy">
+          <div class="card-body">
+            <h3>剧目排练：把情感压缩到三分半钟</h3>
+            <p>剧目是舞蹈艺考中最能体现个人风格的部分。我练的时候会先只做呼吸和眼神，不急着上动作，等身体的情绪先到位，再把技术组合嵌进去，这样整支舞看起来才是连贯的，而不是一串动作的堆叠。</p>
+            <div class="tags"><span class="tag">剧目</span><span class="tag">表现力</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=80" alt="舞蹈艺考生进行核心力量与体能训练" loading="lazy">
+          <div class="card-body">
+            <h3>体能：决定后半段的完成度</h3>
+            <p>很多舞蹈艺考生的剧目前半段很好，结尾却明显掉气。我每周固定两次核心和耐力训练，重点是控制而不是极限，让身体在考试的高压环境下也能保持呼吸匀称、动作不塌。</p>
+            <div class="tags"><span class="tag">体能</span><span class="tag">核心</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=800&q=80" alt="舞蹈艺考生排练前做热身与关节活动" loading="lazy">
+          <div class="card-body">
+            <h3>热身与放松：被低估的一半训练</h3>
+            <p>我把热身和放松看作训练的一部分而不是可选项。热身激活关节和心肺，放松降低第二天的酸痛感，这两件事做扎实之后，我的训练连续性明显变好，受伤的次数也少了。</p>
+            <div class="tags"><span class="tag">康复</span><span class="tag">热身</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?auto=format&fit=crop&w=800&q=80" alt="舞蹈艺考生在窗边整理训练笔记与考试计划" loading="lazy">
+          <div class="card-body">
+            <h3>复盘记录：让每一天的训练可被检验</h3>
+            <p>每天训练结束我都会写三行：今天做到了什么、哪里卡住、明天第一件事练什么。舞蹈艺考的进步是慢变量，靠感觉容易误判，写下来才知道一周前的问题是否真的被解决了。</p>
+            <div class="tags"><span class="tag">复盘</span><span class="tag">计划</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Journal -->
+  <section id="journal">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Notes</span>
+        <h2>舞蹈艺考备考笔记与经验分享</h2>
+        <p>这里是我陆续整理下来的舞蹈艺考生经验，包含训练方法、考试流程和心态调整。可以按主题筛选，也可以直接搜索你想看的内容。</p>
+      </div>
+
+      <div class="search-box">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input id="searchInput" type="search" placeholder="搜索笔记，例如：软开度、剧目、心态" aria-label="搜索备考笔记">
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="笔记主题筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="基本功">基本功</button>
+        <button class="chip" data-cat="剧目">剧目</button>
+        <button class="chip" data-cat="考试流程">考试流程</button>
+        <button class="chip" data-cat="心态">心态</button>
+        <button class="chip" data-cat="择校">择校</button>
+      </div>
+
+      <div class="grid g3" id="noteGrid">
+        <article class="card" data-cat="基本功" data-key="软开度 压腿 呼吸 拉伤 训练">
+          <img src="https://images.unsplash.com/photo-1508807526345-15e9b5f4eaff?auto=format&fit=crop&w=800&q=80" alt="舞蹈艺考生在练功房进行软开度压腿训练" loading="lazy">
+          <div class="card-body">
+            <h3>软开度卡住不动怎么办</h3>
+            <p>我卡在竖叉的两周里试过很多方法，最后真正有效的是把训练拆成三件事：先激活髋部、再慢速进入、最后主动收缩。一次只比上一次多一点点，保持三天不受伤，比一次性压到位更划算。</p>
+            <div class="tags"><span class="tag">基本功</span><span class="tag">软开度</span></div>
+            <div class="card-foot">
+              <button class="like-btn" data-like="12">♡ 12</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧目" data-key="剧目 表现力 呼吸 眼神 三分半">
+          <img src="https://images.unsplash.com/photo-1502519144081-acca18599776?auto=format&fit=crop&w=800&q=80" alt="舞蹈艺考生排练时对镜练习剧目眼神与呼吸" loading="lazy">
+          <div class="card-body">
+            <h3>剧目练到“像自己”的那一步</h3>
+            <p>最初我把老师给的动作做得一模一样，却总觉得空。后来我录下自己跳的版本反复看，发现问题在于呼吸点在音乐之外。调整之后整支舞的重心就落在身体上了，舞蹈艺考的剧目评判也因此稳了很多。</p>
+            <div class="tags"><span class="tag">剧目</span><span class="tag">表现力</span></div>
+            <div class="card-foot">
+              <button class="like-btn" data-like="27">♡ 27</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="考试流程" data-key="统考 候场 报幕 自我介绍 流程">
+          <img src="https://images.unsplash.com/photo-1499374779411-7c1e8ca2b4f0?auto=format&fit=crop&w=800&q=80" alt="舞蹈艺考生在考场外候场准备省统考" loading="lazy">
+          <div class="card-body">
+            <h3>省统考当天我做的 7 件事</h3>
+            <p>提前两小时起床、按考试时间吃一点好消化的食物、提前检查服装与号码牌、候场时只做轻活动不硬压、进场前深呼吸三次、报幕声音放出来、跳完认真谢幕。流程做熟了，紧张就少一半。</p>
+            <div class="tags"><span class="tag">考试流程</span><span class="tag">省统考</span></div>
+            <div class="card-foot">
+              <button class="like-btn" data-like="41">♡ 41</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="心态" data-key="心态 紧张 焦虑 失误 自我怀疑">
+          <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=800&q=80" alt="舞蹈艺考生坐在窗边调整考试心态" loading="lazy">
+          <div class="card-body">
+            <h3>跳错之后，我把注意力放回哪里</h3>
+            <p>一次模拟里我断了动作，后面越跳越乱。老师说我缺的不是技术而是“接回去的能力”。从那以后我专门练被打断后重新进入音乐，舞蹈艺考真正考的是失误之后还能不能把剩下的部分跳完整。</p>
+            <div class="tags"><span class="tag">心态</span><span class="tag">应变</span></div>
+            <div class="card-foot">
+              <button class="like-btn" data-like="19">♡ 19</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="择校" data-key="择校 目标院校 校考 风格 报考">
+          <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=800&q=80" alt="舞蹈艺考生整理目标院校资料与报考计划" loading="lazy">
+          <div class="card-body">
+            <h3>舞蹈艺考生的择校表怎么排</h3>
+            <p>我做了三栏：把握较大的、需要拼一把的、作为兜底的。每栏写下考试内容、身体条件要求和往年节奏，结合自己的强项排顺序。择校这件事，提前一个月想清楚，真的能省掉考场上的很多犹豫。</p>
+            <div class="tags"><span class="tag">择校</span><span class="tag">校考</span></div>
+            <div class="card-foot">
+              <button class="like-btn" data-like="33">♡ 33</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="基本功" data-key="音乐感 节拍 基本功 组合 韵律">
+          <img src="https://images.unsplash.com/photo-1520975916090-3105956dac38?auto=format&fit=crop&w=800&q=80" alt="舞蹈艺考生在听音乐练习节奏与身体韵律" loading="lazy">
+          <div class="card-body">
+            <h3>音乐感是练出来的，不是天生的</h3>
+            <p>我原来只听拍子，后来改成先数小节、再跟旋律。基训组合里每个衔接都要落在呼吸的延长线上，身体才不会显得急。舞蹈艺考生的音乐感一旦补上，动作的干净度会明显提升。</p>
+            <div class="tags"><span class="tag">基本功</span><span class="tag">音乐感</span></div>
+            <div class="card-foot">
+              <button class="like-btn" data-like="24">♡ 24</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到相关笔记，换个关键词试试，比如“软开度”或“心态”。</p>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="wrap about-grid">
+      <div>
+        <img src="https://images.unsplash.com/photo-1552693673-1bf958298935?auto=format&fit=crop&w=900&q=80" alt="舞蹈艺考生江怡在练功房里的个人肖像" loading="lazy">
+      </div>
+      <div class="about-text">
+        <span class="eyebrow">About Me</span>
+        <h2>关于江怡：一个把训练写下来的舞蹈艺考生</h2>
+        <p>我叫江怡，四岁开始接触舞蹈，初中住校后真正把练舞当成日常。决定走舞蹈艺考这条路的时候，家里人担心我吃不了苦，但我心里其实很确定：我喜欢那种把身体练到能表达情绪的感觉。</p>
+        <p>备考这段日子，我最大的变化不是柔韧性数字，而是学会了和自己相处。练功房里没有观众，只有镜子里的自己和一点点挪动的进度条。舞蹈艺考生这三个字，对我来说是每天六点的闹钟，也是把一件小事重复到接近本能的过程。</p>
+        <ul class="about-list">
+          <li>坚持记录每日训练数据与伤痛恢复情况，训练习惯稳定。</li>
+          <li>主修芭蕾基训与中国民族民间舞，擅长抒情类剧目。</li>
+          <li>同时准备省统考与多所院校校考，熟悉完整考试流程。</li>
+          <li>愿意把踩过的坑讲清楚，让同行少走一点弯路。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quote -->
+  <section>
+    <div class="wrap">
+      <div class="band">
+        <blockquote>“练功房里的每一小时都不会白费，它可能不在今天的成绩里，但一定会出现在你抬头、转身、落地的那个瞬间。”</blockquote>
+        <cite>—— 江怡，写给所有正在准备舞蹈艺考的同行</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>舞蹈艺考常见问题解答</h2>
+        <p>这些问题来自我备考一年里被问得最多的内容，也整理了我自己反复确认过的答案。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">舞蹈艺考生需要提前多久开始准备？<span class="ico">+</span></button>
+          <div class="faq-a"><p>如果基础一般，建议至少提前一年到一年半开始系统训练，先补基本功和软开度，再确定剧目。基础较好、身体条件有优势的同学，也可以用八个月左右的节奏完成备考，但软开度和体能的底子越早开始越稳。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">省统考和校考可以都参加吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>可以，而且建议都准备。省统考成绩是很多院校录取的基础，校考则给了更灵活的展示空间。两者考试内容有重叠，剧目和基本功可以共用一套准备，但要留意不同院校对考试内容、身体条件和着装的具体要求。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">训练中受伤了还能继续备考吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>要看具体情况，但原则上不硬扛。舞蹈艺考的备考周期长，一次急性拉伤拖上两三周，损失远大于一天的训练量。我的做法是立刻减少受影响部位的动作，用上肢、核心和音乐感训练填补训练时间，等恢复后再逐步加量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">剧目该选适合自己的还是选好看的？<span class="ico">+</span></button>
+          <div class="faq-a"><p>优先选适合自己的。舞蹈艺考的评委在很短的时间里看的是完成度和身体条件是否被合理呈现。一支能跳得稳、情绪连贯、技术不勉强的剧目，通常比难度更高但细节丢失的剧目更有说服力。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">备考期间怎么平衡文化课？<span class="ico">+</span></button>
+          <div class="faq-a"><p>我给自己的安排是固定时段、固定任务，训练和学文化课不互相挤占。舞蹈艺考生的文化课分数同样重要，尤其校考结束后到高考这段时间，更需要提前保留学习的连续性，别等到最后才补。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="eyebrow">Join Me</span>
+          <h2>和我一起把舞蹈艺考的每一步落下来</h2>
+          <p>如果你也在准备舞蹈艺考，欢迎关注我的备考更新。喜欢某篇笔记可以点个赞或收藏，也可以把这一页分享给正在一起训练的同学。</p>
+        </div>
+        <div>
+          <div class="tool-row">
+            <button class="mini-btn" id="shareBtn">分享提示</button>
+            <button class="mini-btn" id="copyBtn">复制链接</button>
+            <button class="mini-btn" id="authorBtn">作者信息</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>江怡 · 舞蹈艺考生</h3>
+        <p>一名正在备考的舞蹈艺考生，记录训练日常、考试流程与心态调整，希望这些真实的经验能帮到同样在跳舞路上的你。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul class="foot-links">
+          <li><a href="#timeline">备考历程</a></li>
+          <li><a href="#training">训练日常</a></li>
+          <li><a href="#journal">备考笔记</a></li>
+          <li><a href="#about">关于我</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注方向</h3>
+        <ul class="foot-links">
+          <li><a href="#journal">软开度训练方法</a></li>
+          <li><a href="#journal">剧目表现力提升</a></li>
+          <li><a href="#journal">省统考与校考流程</a></li>
+          <li><a href="#journal">舞蹈艺考择校思路</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 江怡 · 舞蹈艺考生备考记录</span>
+      <span>内容为个人备考整理，仅供参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-label="作者信息">
+  <div class="modal-card">
+    <img class="avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80" alt="舞蹈艺考生江怡的头像">
+    <h3>江怡</h3>
+    <p>2026 届舞蹈艺考生，主攻芭蕾基训与抒情类剧目，持续更新备考心得与训练方法。</p>
+    <button class="btn btn-primary" id="closeModal">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      navLinks.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.like, 10);
+      var on = btn.classList.toggle('on');
+      btn.textContent = (on ? '♥ ' : '♡ ') + (on ? base + 1 : base);
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#noteGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.dataset.cat === currentCat;
+      var text = (card.textContent + ' ' + (card.dataset.key || '')).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var ok = catOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    emptyNote.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 分享 / 复制 / 作者弹窗 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('提示：可以用右上角菜单转发给一起备考的同学');
+  });
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏'); });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏');
+    }
+  });
+  var modal = document.getElementById('authorModal');
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    modal.classList.add('show');
+  });
+  document.getElementById('closeModal').addEventListener('click', function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('show');
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
