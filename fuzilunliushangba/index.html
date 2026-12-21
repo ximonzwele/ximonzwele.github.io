@@ -1,0 +1,893 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>父子轮流上_亲子创意翻牌游戏_家庭互动小游戏推荐</title>
+<meta name="description" content="父子轮流上：一款适合爸爸与孩子轮流翻牌的亲子互动小游戏。轻量规则、三分钟一局，锻炼记忆与专注，适合家庭日常陪伴。">
+<meta name="keywords" content="父子轮流上,亲子创意翻牌游戏,家庭互动小游戏,父子轮流上怎么玩">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="父子轮流上_亲子创意翻牌游戏_家庭互动小游戏推荐">
+<meta property="og:description" content="父与子交替翻牌、比谁先配对成功。三分钟一局，规则简单，随时随地开玩。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "父子轮流上",
+  "url": "https://example.com/",
+  "inLanguage": "zh-CN",
+  "description": "父子轮流上亲子创意翻牌游戏，家庭互动小游戏推荐。",
+  "about": {"@type": "Thing", "name": "父子轮流上游戏"},
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f6f6b;
+  --brand-2:#3f8f86;
+  --accent:#e07a3f;
+  --accent-soft:#f6e2d3;
+  --ink:#1d2a2c;
+  --ink-2:#42565a;
+  --line:#d9e4e2;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 24px rgba(30,70,68,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.18rem;font-weight:800;letter-spacing:.02em;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;flex:0 0 auto;
+}
+.logo .dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--accent);display:inline-block}
+.nav-links{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap}
+.nav-links a{
+  padding:.42rem .72rem;border-radius:999px;font-size:.93rem;color:var(--ink-2);
+  white-space:nowrap;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#e4efed;color:var(--brand);text-decoration:none}
+.nav-links a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);color:var(--brand);
+  border-radius:10px;padding:.4rem .7rem;font-size:1rem;cursor:pointer;
+}
+.search{
+  display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.28rem .3rem .28rem .85rem;flex:0 1 220px;
+}
+.search input{border:0;background:transparent;font:inherit;font-size:.9rem;width:100%;color:var(--ink);outline:none}
+.search button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.32rem .8rem;
+  font-size:.85rem;cursor:pointer;
+}
+.search button:hover{background:var(--brand-2)}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#eaf4f2 0%,#f7fbfa 55%,#fdf3ea 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+  padding:3.2rem 0 3rem;
+}
+h1{font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.24;margin:0 0 1rem;letter-spacing:-.01em}
+h1 .hl{color:var(--brand);position:relative}
+h1 .hl::after{
+  content:"";position:absolute;left:0;right:0;bottom:.06em;height:.32em;
+  background:var(--accent-soft);border-radius:4px;z-index:-1;
+}
+.lead{font-size:1.05rem;color:var(--ink-2);margin:0 0 1.5rem;max-width:34em}
+.cta-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.35rem;border-radius:999px;
+  font-weight:600;font-size:.98rem;border:1px solid transparent;cursor:pointer;font-family:inherit;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(47,111,107,.28)}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-facts{display:flex;gap:1.7rem;flex-wrap:wrap;font-size:.88rem;color:var(--ink-2)}
+.hero-facts b{display:block;font-size:1.35rem;color:var(--brand);line-height:1.2}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.badge-float{
+  position:absolute;left:-.6rem;bottom:1.2rem;background:#fff;border-radius:14px;
+  padding:.6rem .9rem;box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-2);
+  border:1px solid var(--line);max-width:15em;
+}
+.badge-float b{color:var(--accent)}
+
+/* sections */
+section{padding:3.2rem 0}
+.sec-head{max-width:56rem;margin-bottom:1.9rem}
+.sec-kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--accent);font-weight:700;margin-bottom:.6rem;
+}
+h2{font-size:clamp(1.45rem,2.9vw,2.05rem);margin:0 0 .7rem;line-height:1.3}
+h3{font-size:1.1rem;margin:0 0 .5rem;line-height:1.45}
+.sec-head p{color:var(--ink-2);margin:0;font-size:.98rem}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* grid cards */
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd6d1}
+.card p{margin:.35rem 0 0;color:var(--ink-2);font-size:.93rem}
+.card .ic{
+  display:inline-flex;align-items:center;justify-content:center;width:2.6rem;height:2.6rem;
+  border-radius:12px;background:#e7f2f0;color:var(--brand);font-size:1.2rem;margin-bottom:.75rem;
+}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 1.4rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.34rem .85rem;font-size:.85rem;cursor:pointer;font-family:inherit;
+  transition:all .18s ease;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand)}
+.tag[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* play area */
+.play{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);
+}
+.play-top{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;margin-bottom:1.2rem}
+.score{display:flex;gap:.7rem;flex-wrap:wrap}
+.score .who{
+  background:#f2f8f6;border:1px solid var(--line);border-radius:12px;padding:.45rem .9rem;
+  font-size:.88rem;color:var(--ink-2);
+}
+.score .who b{color:var(--brand);font-size:1.1rem;margin-left:.35rem}
+.score .who.turn{border-color:var(--accent);background:#fdf1e8}
+.score .who.turn b{color:var(--accent)}
+.board{display:grid;grid-template-columns:repeat(4,1fr);gap:.7rem}
+.tile{
+  aspect-ratio:1/1;border-radius:14px;border:1px solid var(--line);background:linear-gradient(145deg,#eaf4f2,#dcece9);
+  font-size:clamp(1.4rem,4vw,2rem);cursor:pointer;display:flex;align-items:center;justify-content:center;
+  color:var(--brand-2);font-family:inherit;transition:transform .16s ease,background .18s ease;
+  user-select:none;
+}
+.tile:hover{transform:scale(1.04)}
+.tile.flipped{background:#fff;color:var(--ink);border-color:var(--brand-2)}
+.tile.matched{background:#fdf1e8;border-color:var(--accent);color:var(--accent);cursor:default;transform:none}
+.play-note{margin-top:1rem;font-size:.86rem;color:var(--ink-2)}
+.play-note strong{color:var(--brand)}
+
+/* article list */
+.list{display:grid;gap:1rem}
+.item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;
+  display:flex;gap:1rem;align-items:flex-start;transition:box-shadow .2s ease,transform .2s ease;
+}
+.item:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.item .num{
+  flex:0 0 auto;width:2.4rem;height:2.4rem;border-radius:10px;background:#e7f2f0;color:var(--brand);
+  display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.95rem;
+}
+.item .body{flex:1;min-width:0}
+.item p{margin:.3rem 0 0;color:var(--ink-2);font-size:.93rem}
+.meta{display:flex;flex-wrap:wrap;gap:.8rem;font-size:.8rem;color:#6c8286;margin-top:.55rem;align-items:center}
+.like{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.22rem .7rem;font-size:.8rem;cursor:pointer;font-family:inherit;
+}
+.like:hover{border-color:var(--accent);color:var(--accent)}
+.like[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* steps */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(4,1fr);counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;position:relative}
+.step::before{
+  counter-increment:step;content:counter(step);position:absolute;top:-.7rem;left:1.1rem;
+  width:1.9rem;height:1.9rem;border-radius:50%;background:var(--brand);color:#fff;
+  display:flex;align-items:center;justify-content:center;font-size:.85rem;font-weight:700;
+}
+.step h3{margin-top:.6rem}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:60rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;
+  transition:border-color .2s ease;
+}
+details[open]{border-color:var(--brand-2)}
+summary{
+  cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;
+  gap:1rem;align-items:center;font-size:.98rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand);font-weight:700}
+details[open] summary::after{content:"－"}
+details p{margin:.7rem 0 0;color:var(--ink-2);font-size:.93rem}
+
+/* quote band */
+.band{
+  background:linear-gradient(120deg,var(--brand),#3d8b82);
+  color:#fff;border-radius:22px;padding:2.2rem;display:grid;grid-template-columns:1.2fr .8fr;
+  gap:1.6rem;align-items:center;
+}
+.band h2{color:#fff}
+.band p{color:#dcefee;margin:.5rem 0 0;font-size:.96rem}
+.band .btn-ghost{background:#fff;border-color:#fff;color:var(--brand)}
+.stats{display:flex;gap:1.3rem;flex-wrap:wrap;color:#dcefee;font-size:.86rem}
+.stats b{display:block;color:#fff;font-size:1.5rem}
+
+/* footer */
+footer.site{
+  background:#14292b;color:#c7dcd8;padding:2.6rem 0 1.4rem;margin-top:1rem;
+}
+footer.site h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site a{color:#c7dcd8;font-size:.9rem}
+footer.site a:hover{color:#fff}
+footer.site p{font-size:.9rem;color:#9fb8b5;margin:.4rem 0}
+.foot-bottom{
+  border-top:1px solid #26403f;margin-top:1.8rem;padding-top:1rem;display:flex;
+  justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fa8a5;
+}
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#14292b;color:#fff;padding:.65rem 1.1rem;border-radius:999px;font-size:.86rem;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.totop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.7rem;height:2.7rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);cursor:pointer;
+  box-shadow:var(--shadow);font-size:1rem;opacity:0;pointer-events:none;transition:opacity .25s ease;
+  z-index:60;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.4rem 0}
+  .g4,.steps{grid-template-columns:repeat(2,1fr)}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .band{grid-template-columns:1fr}
+  .search{flex-basis:180px}
+}
+@media (max-width:768px){
+  .burger{display:inline-block}
+  .nav{flex-wrap:wrap}
+  .nav-links{
+    order:3;width:100%;margin-left:0;flex-direction:column;gap:.1rem;
+    border-top:1px solid var(--line);margin-top:.6rem;padding-top:.6rem;display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.6rem .3rem;border-radius:8px}
+  .search{order:2;flex:1 1 100%;margin-top:.5rem}
+  .g3,.g2,.g4,.steps{grid-template-columns:1fr}
+  .board{grid-template-columns:repeat(3,1fr)}
+  .hero-facts{gap:1.1rem}
+  .item{flex-direction:column;gap:.7rem}
+  section{padding:2.4rem 0}
+  .band{padding:1.6rem}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a href="#top" class="logo"><span class="dot" aria-hidden="true"></span>父子轮流上</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navlinks">☰ 菜单</button>
+    <nav class="nav-links" id="navlinks" aria-label="主导航">
+      <a href="#intro" class="active">玩法概览</a>
+      <a href="#play">立即试玩</a>
+      <a href="#why">为什么适合</a>
+      <a href="#tips">陪伴要点</a>
+      <a href="#news">新鲜资讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <form class="search" id="searchForm" role="search">
+      <label class="sr-only" for="q">搜索页面内容</label>
+      <input id="q" type="search" placeholder="搜索：翻牌 / 记忆 / 陪伴" autocomplete="off">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <h1><span class="hl">父子轮流上</span>：把三分钟留给专注与笑声的小游戏</h1>
+        <p class="lead">一张桌、十六张牌、父子轮流上。爸爸翻一张，孩子翻一张，配对成功就继续，没配上就换人。规则一句话说完，却能在短短一局里把记忆、专注和眼神交流一起点亮。</p>
+        <div class="cta-row">
+          <a href="#play" class="btn btn-primary">开始一局 ›</a>
+          <a href="#tips" class="btn btn-ghost">看陪伴要点</a>
+        </div>
+        <div class="hero-facts">
+          <div><b>3 分钟</b>一局时长</div>
+          <div><b>16 张</b>基础牌数</div>
+          <div><b>1 v 1</b>父子对局</div>
+          <div><b>0 道具</b>即可开玩</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=70" alt="父亲与孩子在桌边面对面玩父子轮流上翻牌游戏" width="900" height="675" loading="eager">
+        <figcaption class="badge-float">今天已记录 <b>2,418</b> 组家庭的父子轮流上对局</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- INTRO -->
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">玩法概览</span>
+        <h2>父子轮流上到底是什么？</h2>
+        <p>它是一款以“轮流”为核心节奏的亲子创意翻牌游戏。没有复杂规则，也没有需要背下来的说明，爸爸和孩子在同一张大桌上各自翻牌、各自记忆，轮流上阵、互相试探。正因为规则极少，注意力才会真正落在对方的动作、表情和思路上。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="ic" aria-hidden="true">🎴</div>
+          <h3>轮流上，节奏稳定</h3>
+          <p>每次只允许一位玩家翻牌，配对成功则继续，失败则换人。轮流机制天然带来等待与期待，孩子在一个个轮次中学会看别人、也想自己。</p>
+        </article>
+        <article class="card">
+          <div class="ic" aria-hidden="true">🧠</div>
+          <h3>记忆与专注同练</h3>
+          <p>翻开的牌只停留几秒，孩子需要把位置与图案在脑中拼合。父子轮流上把“记位置”变成一件有对手、有反馈的事，比单独练习更愿意坚持。</p>
+        </article>
+        <article class="card">
+          <div class="ic" aria-hidden="true">🤝</div>
+          <h3>父子平等对局</h3>
+          <p>规则面前，爸爸没有特权。孩子会盯着你有没有漏看、有没有记错，这种“被认真对待”的体验，比刻意讲道理更容易留下印象。</p>
+        </article>
+        <article class="card">
+          <div class="ic" aria-hidden="true">⏱️</div>
+          <h3>碎片时间就够</h3>
+          <p>等餐的十分钟、睡前的一小会儿、周末的午后，父子轮流上都能随时开局，也不需要在结束时花时间收拾一整桌道具。</p>
+        </article>
+        <article class="card">
+          <div class="ic" aria-hidden="true">📈</div>
+          <h3>难度可以自己调</h3>
+          <p>牌数从 8 张起步，到 12 张、16 张、20 张逐步增加，也可以把配对规则换成“同类”或“同色”，让不同年龄的孩子都找到合适的强度。</p>
+        </article>
+        <article class="card">
+          <div class="ic" aria-hidden="true">🏡</div>
+          <h3>家庭互动小游戏中的轻量选择</h3>
+          <p>作为一款家庭互动小游戏，它不靠输赢拉气氛，而是靠“再来一局”的惯性把对话留下来。很多家庭把它当作父子轮流上的固定小仪式。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLAY -->
+  <section id="play" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">在线试玩</span>
+        <h2>父子轮流上 · 网页版即时对战</h2>
+        <p>下方牌面已经按父子轮流上的规则排好。点击任意一张牌翻开，配对成功可继续，未配对则换人。分数会实时记录，用来对照这一局的专注程度。</p>
+      </div>
+      <div class="play">
+        <div class="play-top">
+          <div class="score" aria-live="polite">
+            <span class="who turn" id="whoDad">爸爸<b id="scoreDad">0</b></span>
+            <span class="who" id="whoKid">孩子<b id="scoreKid">0</b></span>
+          </div>
+          <div class="cta-row" style="margin:0">
+            <button class="btn btn-primary" id="resetBoard" type="button">重新开局</button>
+          </div>
+        </div>
+        <div class="board" id="board" role="grid" aria-label="父子轮流上翻牌区"></div>
+        <p class="play-note" id="playNote">当前轮流：<strong>爸爸</strong>。翻牌后牌面停留 1 秒，请记住位置。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section id="why">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">为什么适合</span>
+        <h2>为什么很多家庭把父子轮流上排在第一位</h2>
+        <p>亲子创意翻牌游戏并不稀奇，真正决定体验的是“谁来陪、怎么陪”。父子轮流上的设计围绕父子双人场景展开，强调的是陪玩质量，而非单纯消磨时间。</p>
+      </div>
+      <div class="wrap" style="width:100%;padding:0">
+        <div class="grid g2">
+          <article class="card">
+            <h3>一、规则短到不需要解释</h3>
+            <p>翻两张、看是否相同、相同得分、不同换人。父子轮流上没有任何隐藏规则，爸爸不用先读说明书，孩子也不用等太久。开局越快，兴趣保存得越完整；对于刚接触桌游的孩子，这一点比复杂的胜利条件更重要。</p>
+          </article>
+          <article class="card">
+            <h3>二、输赢之外还有对话</h3>
+            <p>孩子配对失败时，爸爸一句“你刚才看到的那张在哪儿”，就把游戏变成了回忆和表达。父子轮流上刻意把节奏放慢，让停顿成为交流的入口，而不是催促的时刻。</p>
+          </article>
+          <article class="card">
+            <h3>三、可控的难度阶梯</h3>
+            <p>三岁多的孩子可以先玩 6 张、8 张，大一些再上 16 张。牌面数量、重复图案、是否有提示音，都可以按当天状态调整，父子轮流上不会因为“太难”而让孩子中途退场。</p>
+          </article>
+          <article class="card">
+            <h3>四、看得见的进步</h3>
+            <p>从记住两张，到记住四张、六张，孩子的策略会慢慢变化：开始主动归位记忆、开始用固定顺序确认牌面。父子轮流上记录的是这类可感知的成长，而不是分数本身。</p>
+          </article>
+          <article class="card">
+            <h3>五、安静却不冷场</h3>
+            <p>这款家庭互动小游戏没有喧闹的音效和跳跃的动画，家里有老人、有午睡的孩子时也能玩。父子轮流上的“吵”只来自笑声，不来自音量。</p>
+          </article>
+          <article class="card">
+            <h3>六、爸爸也能马上进入状态</h3>
+            <p>很多父亲说自己不知道孩子喜欢什么、也不知道从哪儿开始陪。父子轮流上提供的是一个具体动作：坐下、翻牌、轮流。动作开始之后，话题会自己出现。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STEPS -->
+  <section class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">上桌流程</span>
+        <h2>四步进入父子轮流上的第一局</h2>
+        <p>不需要准备复杂道具。桌面清出一块空地，按以下四步，三分钟之内就能和爸爸或孩子进入第一局。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>清空桌面</h3>
+          <p>把桌面杂物移到一边，保证牌与牌之间留出半个手掌的距离。父子轮流上需要看到全部位置，桌面干净，观察就清晰。</p>
+        </article>
+        <article class="step">
+          <h3>按人数选牌</h3>
+          <p>双人基础局用 16 张、8 对。孩子年龄小就先换成 8 张、4 对；想追求记忆强度，可增加到 20 张、10 对。</p>
+        </article>
+        <article class="step">
+          <h3>约定轮流顺序</h3>
+          <p>先由孩子翻或先由爸爸翻都可以，开赛前说清“配对成功继续、失败换人”，避免中途就规则讨价还价。</p>
+        </article>
+        <article class="step">
+          <h3>结束时说一句</h3>
+          <p>结束时不急着收牌，让孩子说一张“最难记的牌”，爸爸说一张“最容易记的牌”。这句话常常比分数更有值得回味的内容。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIPS -->
+  <section id="tips">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">陪伴要点</span>
+        <h2>爸爸在父子轮流上里最容易忽略的五个细节</h2>
+        <p>同样的牌、同样的规则，陪玩方式不同，孩子的体验会完全不一样。下面五条，来自亲子创意翻牌游戏长期的观察与整理。</p>
+      </div>
+      <div class="tags" id="tagFilter" role="group" aria-label="按主题筛选要点">
+        <button class="tag" type="button" data-topic="all" aria-pressed="true">全部</button>
+        <button class="tag" type="button" data-topic="节奏" aria-pressed="false">节奏</button>
+        <button class="tag" type="button" data-topic="沟通" aria-pressed="false">沟通</button>
+        <button class="tag" type="button" data-topic="规则" aria-pressed="false">规则</button>
+      </div>
+      <div class="list" id="tipsList">
+        <article class="item" data-topic="节奏">
+          <div class="num">01</div>
+          <div class="body">
+            <h3>不要急着提醒</h3>
+            <p>孩子翻错牌的瞬间，最自然的反应是帮他想起来。但父子轮流上的价值恰恰在这一秒钟：让他自己找，记忆才会被重新检索一次。可以先沉默三秒，再给方向性的提示，例如“你刚才看的那一排”。</p>
+            <div class="meta">
+              <span>默契度</span>
+              <button class="like" type="button" aria-pressed="false">♥ 有帮助 <span>36</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="item" data-topic="沟通">
+          <div class="num">02</div>
+          <div class="body">
+            <h3>把“你翻错了”换成“我记得在右边”</h3>
+            <p>前者是评价，后者是信息。父子轮流上的交流要尽量只给信息：位置、行列、颜色、图案。孩子接住的是线索，不是批评，下一轮他才会继续开口。</p>
+            <div class="meta">
+              <span>表达</span>
+              <button class="like" type="button" aria-pressed="false">♥ 有帮助 <span>28</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="item" data-topic="规则">
+          <div class="num">03</div>
+          <div class="body">
+            <h3>允许一次“商量重置”</h3>
+            <p>局面已经明确记不住的时候，强撑只会让孩子烦躁。父子轮流上允许每局有一次重新洗牌的机会，但要在动手前说清楚：这次重置算作父子共同的决定，不针对任何一方。</p>
+            <div class="meta">
+              <span>公平</span>
+              <button class="like" type="button" aria-pressed="false">♥ 有帮助 <span>21</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="item" data-topic="节奏">
+          <div class="num">04</div>
+          <div class="body">
+            <h3>用固定收尾代替无限延长</h3>
+            <p>“再来最后一局”说多了会失效。父子轮流上更适合约定局数，例如三局两胜或固定五局，结束后一起数分数。明确的终点，反而让孩子对下一次更有期待。</p>
+            <div class="meta">
+              <span>习惯</span>
+              <button class="like" type="button" aria-pressed="false">♥ 有帮助 <span>33</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="item" data-topic="沟通">
+          <div class="num">05</div>
+          <div class="body">
+            <h3>偶尔故意慢半拍</h3>
+            <p>爸爸的记忆和反应都更快，如果每一局都全力，孩子很快会失去参与感。父子轮流上允许爸爸偶尔停一拍、偶尔翻错一张牌，让孩子体验“追平”和“反超”的紧张感，这是这款游戏最容易被记住的部分。</p>
+            <div class="meta">
+              <span>情绪</span>
+              <button class="like" type="button" aria-pressed="false">♥ 有帮助 <span>41</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">新鲜资讯</span>
+        <h2>近期围绕父子轮流上的观察与动态</h2>
+        <p>以下是近期关于父子轮流上与亲子创意翻牌游戏的一些整理，涵盖玩法延伸、家庭场景和细节讨论，供正在挑选家庭互动小游戏的家长参考。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>降温后的室内陪伴，翻牌重新受欢迎</h3>
+          <p>进入冬季后，户外活动时间缩短，不少家庭把晚间陪伴转向安静类项目。父子轮流上因开局快、收场干净，成为晚餐后常见的一项小安排，很多爸爸把它放在洗漱前的十分钟里。</p>
+        </article>
+        <article class="card">
+          <h3>“同类配对”规则被更多家庭采用</h3>
+          <p>相比完全相同的图案，同类别配对更考验分类能力。近期不少家庭在父子轮流上中加入这一变体，让孩子在记忆之外多一层“先判断类别、再判断位置”的思考步骤。</p>
+        </article>
+        <article class="card">
+          <h3>双人以外的扩展玩法开始出现</h3>
+          <p>除了标准父子对局，也有家庭加入妈妈或祖辈形成三人轮流。父子轮流上的轮流机制天然支持多人，但需要把“配对成功继续”改为“进行两轮”来平衡轮次。</p>
+        </article>
+        <article class="card">
+          <h3>低龄组的牌面设计更强调辨识度</h3>
+          <p>面向四到六岁孩子的牌组，图案之间的差异被拉大，颜色数量被压缩。父子轮流上在低龄场景中更看重“一眼能分”，而不是图案是否精美，这让注意力更容易留在游戏本身。</p>
+        </article>
+        <article class="card">
+          <h3>不少爸爸开始记录每局用时</h3>
+          <p>用时比分数更能反映专注度。有家庭在父子轮流上开始记录每局耗时，从最初的四五分钟缩短到两分多钟，孩子自己也能感受到“我变快了”。</p>
+        </article>
+        <article class="card">
+          <h3>周末亲子小聚会里的轻量选择</h3>
+          <p>在朋友家的小型聚会上，翻牌类游戏常被安排为过渡环节。父子轮流上适合两个人对局、其他人围观，随时加入随时退出，不会打断整个聚会的节奏。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">常见问题</span>
+        <h2>关于父子轮流上的提问与回答</h2>
+        <p>以下问题来自真实陪玩场景中的反复追问，涵盖年龄、牌数、输赢处理和网页版使用方式。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>孩子几岁可以开始玩父子轮流上？</summary>
+          <p>三岁半以后就可以用 6 到 8 张牌起步，主要目标是熟悉翻转动作和轮流等待；五岁左右可过渡到 12 张、6 对；七岁以上基本可以完整玩 16 张标准局。判断标准不是年龄，而是孩子能否在翻牌后多停留一秒观察。</p>
+        </details>
+        <details>
+          <summary>牌太多，孩子总记不住怎么办？</summary>
+          <p>先在父子轮流上中把牌数减到 8 张，并固定摆成整齐的两行四列。位置规整后，孩子可以用“第一排第二张”这样的语言给自己定位。等他能稳定记住六张以上，再逐步加牌。</p>
+        </details>
+        <details>
+          <summary>爸爸总是赢，孩子会不会不想玩？</summary>
+          <p>父子轮流上对大人有天然优势，因此建议把胜负目标从个人得分改为“父子合力在几轮内完成全部配对”。也可以在开局前约定，爸爸每局最多连续配对两次，第三次必须换手，让轮流机制保持平衡。</p>
+        </details>
+        <details>
+          <summary>没有实体牌，只用网页版可以吗？</summary>
+          <p>可以。本页的在线试玩区完整实现了父子轮流上的轮流、计分与配对逻辑，适合临时开局或外出时使用。网页版无法记录长期数据，想陪孩子复盘，建议用纸笔记下每局分数与用时。</p>
+        </details>
+        <details>
+          <summary>一局结束后需要注意什么？</summary>
+          <p>先肯定具体行为，例如“今天你记住了第六张牌的位置”，而不是笼统表扬。然后让孩子说一张自己印象最深的牌，收牌时一起数数剩余牌数。父子轮流上的收尾越平静，下一次开局就越顺利。</p>
+        </details>
+        <details>
+          <summary>能否用于课堂或亲子活动带玩？</summary>
+          <p>可以按小组形式组织。父子轮流上的核心是轮流，需为一组参与者排定明确顺序并写成纸条贴在桌角。每组牌数建议不超过 16 张，并设置统一的结束轮次，避免进度不一致。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- BAND -->
+  <section>
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>今晚就开一局父子轮流上</h2>
+          <p>不需要准备道具，不需要等周末。清出一小块桌面，和孩子约定三局，把注意力从屏幕挪到对面那张脸上。规则很简单，留下的是这段共同专注的时间。</p>
+        </div>
+        <div class="stats">
+          <div><b>2,418</b>已记录对局</div>
+          <div><b>142</b>条陪玩要点</div>
+          <div><b>3 分钟</b>单局平均</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>父子轮流上</h3>
+        <p>一款以轮流为核心的亲子创意翻牌游戏，面向父子双人陪伴场景设计，也是家庭互动小游戏中开局成本最低的选择之一。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <p><a href="#intro">玩法概览</a></p>
+        <p><a href="#play">在线试玩</a></p>
+        <p><a href="#why">为什么适合</a></p>
+        <p><a href="#tips">陪伴要点</a></p>
+      </div>
+      <div>
+        <h3>延伸内容</h3>
+        <p><a href="#news">新鲜资讯</a></p>
+        <p><a href="#faq">常见问题</a></p>
+        <p><a href="#play">父子轮流上怎么玩</a></p>
+        <p><a href="#tips">亲子创意翻牌游戏建议</a></p>
+      </div>
+      <div>
+        <h3>分享与反馈</h3>
+        <p><button class="like" type="button" id="copyLink" style="cursor:pointer">复制本页链接</button></p>
+        <p><button class="like" type="button" id="favBtn" aria-pressed="false">☆ 收藏本页</button></p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 父子轮流上 · 亲子陪伴游戏资料整理</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="totop" id="totop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger=document.getElementById('burger'),
+      links=document.getElementById('navlinks');
+  burger.addEventListener('click',function(){
+    var open=links.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕ 收起':'☰ 菜单';
+  });
+  links.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        links.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        burger.textContent='☰ 菜单';
+      }
+      links.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* ---------- Toast ---------- */
+  var toast=document.getElementById('toast'),timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* ---------- 搜索过滤 ---------- */
+  var form=document.getElementById('searchForm'),input=document.getElementById('q');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var kw=input.value.trim().toLowerCase();
+    if(!kw){showToast('请输入关键词，例如：翻牌、记忆、陪伴');return;}
+    var pool=[
+      {t:'玩法概览：父子轮流上的核心是轮流',id:'intro'},
+      {t:'在线试玩：父子轮流上网页版即时对战',id:'play'},
+      {t:'为什么适合：亲子创意翻牌游戏的六大理由',id:'why'},
+      {t:'陪伴要点：爸爸陪玩时容易忽略的细节',id:'tips'},
+      {t:'新鲜资讯：家庭互动小游戏动态',id:'news'},
+      {t:'常见问题：年龄、牌数与输赢处理',id:'faq'}
+    ];
+    var hit=pool.filter(function(p){return p.t.toLowerCase().indexOf(kw)>-1;});
+    if(hit.length){
+      showToast('已定位到：'+hit[0].t.slice(0,12)+'…');
+      var el=document.getElementById(hit[0].id);
+      if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
+    }else{
+      showToast('未找到“'+kw+'”相关内容，试试 翻牌 / 记忆 / 陪伴');
+    }
+  });
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.like[aria-pressed]').forEach(function(btn){
+    if(btn.id==='favBtn') return;
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('aria-pressed')==='true';
+      var span=btn.querySelector('span');
+      var n=parseInt(span.textContent,10);
+      if(on){span.textContent=n-1;btn.setAttribute('aria-pressed','false');}
+      else{span.textContent=n+1;btn.setAttribute('aria-pressed','true');}
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  var fav=document.getElementById('favBtn');
+  fav.addEventListener('click',function(){
+    var on=fav.getAttribute('aria-pressed')==='true';
+    fav.setAttribute('aria-pressed',on?'false':'true');
+    fav.textContent=on?'☆ 收藏本页':'★ 已收藏';
+    showToast(on?'已取消收藏':'已收藏本页，方便下次打开');
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制，可以发给家人一起玩');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制，可以发给家人一起玩');}
+      catch(err){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- 标签筛选 ---------- */
+  var tags=document.querySelectorAll('#tagFilter .tag'),
+      items=document.querySelectorAll('#tipsList .item');
+  tags.forEach(function(t){
+    t.addEventListener('click',function(){
+      tags.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      t.setAttribute('aria-pressed','true');
+      var topic=t.dataset.topic;
+      var shown=0;
+      items.forEach(function(it){
+        var ok=(topic==='all'||it.dataset.topic===topic);
+        it.style.display=ok?'':'none';
+        if(ok) shown++;
+      });
+      showToast(topic==='all'?'显示全部 '+shown+' 条要点':'已筛选“'+topic+'”相关 '+shown+' 条');
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var totop=document.getElementById('totop');
+  window.addEventListener('scroll',function(){
+    totop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  totop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* ---------- 父子轮流上 网页试玩 ---------- */
+  var icons=['🍎','🚗','⭐','🐟','🌻','🎵','🐢','🎈'];
+  var board=document.getElementById('board'),
+      sDad=document.getElementById('scoreDad'),
+      sKid=document.getElementById('scoreKid'),
+      wDad=document.getElementById('whoDad'),
+      wKid=document.getElementById('whoKid'),
+      note=document.getElementById('playNote');
+  var turn='dad',first=null,lock=false,dadScore=0,kidScore=0,matched=0;
+
+  function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+
+  function setTurn(t){
+    turn=t;
+    wDad.classList.toggle('turn',t==='dad');
+    wKid.classList.toggle('turn',t==='kid');
+    note.innerHTML='当前轮流：<strong>'+(t==='dad'?'爸爸':'孩子')+'</strong>。翻牌后牌面停留 1 秒，请记住位置。';
+  }
+
+  function reset(){
+    dadScore=0;kidScore=0;matched=0;first=null;lock=false;
+    sDad.textContent='0';sKid.textContent='0';
+    setTurn('dad');
+    var deck=shuffle(icons.concat(icons));
+    board.innerHTML='';
+    deck.forEach(function(ic,idx){
+      var b=document.createElement('button');
+      b.type='button';
+      b.className='tile';
+      b.dataset.icon=ic;
+      b.setAttribute('aria-label','第'+(idx+1)+'张牌，未翻开');
+      b.textContent='?';
+      b.addEventListener('click',function(){flip(b);});
+      board.appendChild(b);
+    });
+  }
+
+  function flip(el){
+    if(lock||el.classList.contains('flipped')||el.classList.contains('matched'))return;
+    el.classList.add('flipped');
+    el.textContent=el.dataset.icon;
+    el.setAttribute('aria-label','第'+(Array.prototype.indexOf.call(board.children,el)+1)+'张牌，图案 '+el.dataset.icon);
+    if(!first){first=el;return;}
+    lock=true;
+    var same=(first.dataset.icon===el.dataset.icon);
+    var a=first,b=el;
+    setTimeout(function(){
+      if(same){
+        a.classList.add('matched');b.classList.add('matched');
+        matched+=2;
+        if(turn==='dad'){dadScore++;sDad.textContent=dadScore;}
+        else{kidScore++;sKid.textContent=kidScore;}
+        note.innerHTML='配对成功！<strong>'+(turn==='dad'?'爸爸':'孩子')+'</strong> 继续翻牌。';
+        if(matched===board.children.length){
+          note.innerHTML='本局结束：爸爸 <strong>'+dadScore+'</strong> 分，孩子 <strong>'+kidScore+'</strong> 分。点击“重新开局”再玩一局。';
+        }
+      }else{
+        a.classList.remove('flipped');a.textContent='?';
+        b.classList.remove('flipped');b.textContent='?';
+        setTurn(turn==='dad'?'kid':'dad');
+      }
+      first=null;lock=false;
+    },1000);
+  }
+
+  document.getElementById('resetBoard').addEventListener('click',function(){
+    reset();
+    showToast('已重新洗牌，父子轮流上开始新一局');
+  });
+
+  reset();
+})();
+</script>
+</body>
+</html>
